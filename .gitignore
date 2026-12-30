@@ -1,0 +1,8 @@
+# LinkedIn drafts stay on this computer
+linkedin/
+
+__pycache__/
+.venv/
+
+# vulnerable apps downloaded for a PoC; link to them in the writeup instead
+target/
