@@ -5,7 +5,11 @@ Every day: one CyLab challenge, one PortSwigger Web Security Academy lab, and on
 Flags are redacted, and every exploit runs against a vulnerable copy on my own machine.
 
 <!-- log -->
-Nothing posted yet.
+Full days so far: **1**
+
+| Day | CyLab | PortSwigger | PoC |
+|---|---|---|---|
+| 2026-12-30 | [Credential Stuffing](entries/2026-12-30/cylab/) | [Path Traversal](entries/2026-12-30/portswigger/) | [PATH TRAVERSAL FLAW IN APACHE 2.4.49](entries/2026-12-30/poc/) |
 <!-- /log -->
 
 ## How it works
