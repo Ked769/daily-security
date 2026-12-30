@@ -24,7 +24,7 @@ MAX_MB = 5
 # Things that shouldn't end up in a public repo
 FLAG = re.compile(r"\b\w*(?:ctf|flag|cylab|csa)\w*\{([^{}\n]+)\}", re.I)
 LAB_URL = re.compile(r"\b(?:exploit-)?[0-9a-f]{24,}\.(?:web-security-academy|exploit-server)\.net", re.I)
-SECRET = re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----|\bgh[pousr]_\w{30,}|\bgithub_pat_\w{30,}|\bAKIA[0-9A-Z]{16}\b")
+SECRET = re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----|\bgh[pousr]_\w{30,}|\bgithub_pat_\w{30,}|\bAKIA[0-9A-Z]{16}\b|\bsk-ant-[\w-]{20,}")
 
 
 def git(*args, check=True):

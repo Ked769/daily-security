@@ -6,3 +6,8 @@ __pycache__/
 
 # vulnerable apps downloaded for a PoC; link to them in the writeup instead
 target/
+
+# API keys and other local settings
+.env
+.env.*
+.claude/settings.local.json
