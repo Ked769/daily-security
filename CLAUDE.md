@@ -30,6 +30,8 @@ python daily.py week     # rough LinkedIn draft from the last seven days
 
 ## Before anything goes public
 
+- Finished entries here are also published by my personal site (Ked769/kedar-site), which rebuilds from this repo and runs the same leak checks. Once that site is hosted, a push here ends up on it too.
+
 - Flags become `picoCTF{redacted}`, and lab addresses become `YOUR-LAB-ID.web-security-academy.net`.
 - No keys, tokens or passwords in any file here. The Anthropic API key stays in the environment, never in this repo.
 - Run `post` only when I ask. If it stops on a leak, fix the file; don't loosen the check or commit around it.
