@@ -40,6 +40,7 @@ Initially, I misunderstood what the session storage meant, but quickly remembere
 Most concepts in this challenge are familiar, so I am using this opportunity to write a script to automatically solve the challenge.
 The script is below:
 
+```
 import requests
 import sys
 import traceback
@@ -92,5 +93,6 @@ def decode_flask_cookie(cookie : str) -> str:
 
 if __name__ == "__main__":
 	solve()
-	print("Solved!")5
+	print("Solved!")
 
+```
