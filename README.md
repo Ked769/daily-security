@@ -9,6 +9,7 @@ Full days so far: **2**
 
 | Day | Done | Activities |
 |---|---|---|
+| 2027-01-01 | 1/3 | PortSwigger: [portswigger](entries/2027-01-01/portswigger/) |
 | 2026-12-31 | 3/3 | PortSwigger: [FILE UPLOAD VULNERABILITIES](entries/2026-12-31/portswigger/) · CyLab: [FORMAT STRING 0](entries/2026-12-31/cylab/) · ICS research: [REVIEW](entries/2026-12-31/icsres/) |
 | 2026-12-30 | 3/3 | PortSwigger: [Path Traversal](entries/2026-12-30/portswigger/) · CVE PoC: [PATH TRAVERSAL FLAW IN APACHE 2.4.49](entries/2026-12-30/poc/) · CyLab: [Credential Stuffing](entries/2026-12-30/cylab/) |
 <!-- /log -->
